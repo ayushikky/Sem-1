@@ -12,10 +12,10 @@ body {
     height: 100vh;
 }
 label {
-    margin-right: 10px;
+   margin-right: 10px;
 }
 input {
-    padding: 8px;
+  padding: 8px;
 }
 button {
     padding: 9px;
@@ -23,7 +23,7 @@ button {
 }
 .op {
     width: 45px;
-    font-size: 18px;
+    font-size: 22px;
 }
 #calculate {
     padding: 10px 25px;
